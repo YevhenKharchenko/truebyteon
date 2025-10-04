@@ -11,11 +11,13 @@
 }
 
 .partners-content-wrapper {
+  border-radius: 8px;
   background-image: url(../img/partners/partners-bg-mob.png);
   background-repeat: no-repeat;
   background-position: top center;
   background-size: cover;
   padding: 30px;
+  overflow: hidden;
 
   @include media(desktop) {
     background-image: url(../img/partners/partners-bg-desk.png);
