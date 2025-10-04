@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Byteon – AI, Big Data & Simulation Research Hub</title>
+    <meta
+      name="description"
+      content="Byteon LLC explores AI, big data, and digital simulations. Discover research fields, projects, publications, and global collaborations shaping the future of computation."
+    />
+    <meta
+      name="keywords"
+      content="Byteon, AI research, big data analytics, simulation models, human-AI interaction, machine learning, European innovation hub"
+    />
+    <meta name="author" content="Byteon Team" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://truebyteon.space" />
+    <link rel="icon" type="image/png" href="/truebyteon/favicon.png" />
+    
+    <script type="module" crossorigin src="/truebyteon/commonHelpers3.js"></script>
+    <link rel="modulepreload" crossorigin href="/truebyteon/assets/header-5dcee233.js">
+    <link rel="stylesheet" href="/truebyteon/assets/header-dde1f79e.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <nav class="nav">
+      <a class="header-logo-link" href="./">
+        <img
+          class="hero-title-img"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA3CAYAAACb4M1PAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAA5USURBVHgB7VoJcFRFGv56ZnKbZBJIQkKOARIIAZQgLgIew3rgVetVu67lquCt6AYtS1fdlWS9dV1kD8varV3AsnZdxRUKsQRBgtwCJtwBAjMJBAIBMjnIOfN6/+733rw3SUgmBwm1lc9i5s17/br//vo/vu4IDGIQgxjEIAYxiIEBw0UIp4vbm6y4A1ZkiN8+pnigWNZtS2XFuMhwUREoiGuwKXlk1FwwFss4Z9x4TJd8HbNZZ29JZm5cJLhoCJxytClPUVg+GWQXpJkN44xx+ZtrXwyLWn1KQfGICDcGGANO4GRXnZPBMp9ImyisEQbxDluSMwoCNYvpwsU5X7x9RFQBBhADRuBEV7XDytlCDnatxpuMUd0mlUjhedz8TH3E6dJi4fIbvIwxS/6OETGLMQDodwKJODsUbx4xkEc+Faffl0zxLuxhqheqZFJga825yu1SWK3PFo+Ic6Mf0a8ETjx4YhZnlvk0X7vkQBJCn9BJYOoPqN6n57y2FmsM+kk3wl5+Lmr28YKSsclu9AP6hcDx+11OZg2ZRwHplK4jOfDnNO6PW90Ddau0J9EWhjHhIbiEqNrR1II6n8oal2tgyplGAnAxKAW7xqRe8LC+oAQ6ilz2qHA2n4Z50BhQL6h0bSGhoggSVTJ1UmQ7E0HLM5JReK6BiLRgTFgoHquoQq1P0RtqCyLY10NaWyTO3dximbsvO30ZLhBsuAAQxEWGK3lQlDyuiDxnCBN5JcnhUHya33FJrJ88f1u6cQmzksf5UNHqlfdGh4YgiimogY9LgrVK4ydeXSBNPzIHfN6lOXtLFykt1oKS3BFu9DH63AOzi3Y7ERKykPhwyAEYkx4hCyeTXqF6isnbzidcdPw+ORH1gkSvF2vrGnC8tbV9I9ZRzmwring+vFhckjvWjT5CnxGYXVTk5FbbPJqD03Rblko1lZGjyJzHDElimnCM1YoroiIl0weam4kkr9+tXk9JxrKaGmyjMJZG62XH73Wq2FavOdMdvl0hUm0oo8f5By8b3yf5sdcEOoqK7JQH5tGk5hq6TSVJEmZhKg9ajvM/k48N0bdq9Bh8V1sj554dHoG88nLUKook8Y3hw4lADxF4DoFepSdK7adG3P1DhuJ2u12G/idnzmBNbS3UheN6sRa2uOnnnYdyc3u1v+5VDhy5/QfScr58LrZfmg4RH8NDw/gDQxNYdng4Klpa2F9PVoocRlxwjS9GWcwQHjEWqywQR1uaJReTo6IQRTrZ49VDlTpXfJRSvfC/FLDXMy6zwyKIvFjMcpXyaKpS32bnIGd3sVpjNF+Vr6gppmhU0Y5FPlgK3Lm5bvQAPfLAzG3rnT6LjfIcc7TtTHjXyylprFbx8Y+rTrI744YiOyISLx11BbTTcUf8UDwwNBFraqoF2YixWbGavE1c62X4rTQHllafwdb6ug62egabMVYbHkhIlP2Je3U+Lz4+fRKLq075xaJRxALnRNGdf+TyqQXoJrpFoGPzWge32RYKPSdG5H7hZpTYsUTWWxmZGB4SijryGoE5R0qwv7ER+oSF7VOiY/HMsFQca27CmxVlMtz8PZki9CdRMXg7YxT1cYD6aABvLxbl9V1DEjCH+vvyzCl8XFVJMsfXdqZcCxFmHsecc+iXm1JOvnvyVUHnx6AItBettce0gI6ZWL6mbY1PDcJzfp2cgeti4/GbsoPkLbWGc3BDusTaQvBy6kgK81D8ubIcW2V+gkaawVxqWDjecWTJd14sO4QKKiwGDAV9ZUwsnk5Op+dNeP3YEXUhTOOq3zxQWOpPdAmvpkfmb8NRTP5/Z+XUGW70BYFpm1Z/Sd3frr2glTtZ4eTvWUmpmJWYiv+eOYGFJ4+hluSGcSSgItZmk23uGjIMfzrhwhfkJe2MoQnE+Nsl4QV3CbbW1WicGRVHfEVTu9+lZSIlJIz6cxvtYPZNrnGtO5ih0g0H1DWjXrq1cZil2tvYMqlyxs1udIIui8jwDSsm+rj3dk2C0MbBGHRqTBx7d8Q4Mv4sbtu7WRKn7Wj9ziQ8aCp55W/TRmOV5xS124IaKg7MRK6+i5idmI5Zw9Kx5HQFrtm5sY0lWrzRfw8lpePuhBQsrCzDkqoTxnbOFPrmQsMCBLraj6J5sSpNFebf0Shc34/HWW18LsThbm8I9PEWO0OIrsmkv6eER/D3R06Q+uT5wzuxpfZs26nKpjmR0XjVMVbeeezgjzja3AB97fU24mpqTDzmpmVh37la3LJ7Ay1Ea0ChlR6kM0TXN8Ql0Li7ZHs1Ek3MiZcUffW0sfxVIyCuVWkjTncEeYp6+u2XEvJ1Fosu0CWBTV4Uh1u9HiFVKLzYw8NG4ueJqWz+0QP4vKpC28OaJwEZhs+ljcFYInD+0RJsrjljdGhqmxYeiVczxsn288vVdmq4SQkMRZuqYtCjEU9budYm6sen9qXzgcAK3dYuTYjKe/KZoskqxpjejstLNdqYwgrRWwI9M+70JKz97LmHUjLnPZqS6fj8VBlmFn+neolqhyb2VZn6SEomHk4ZhX8cL8Wrh4t1zgJCLDYkBA8nZ2LmkGQUuHZhk+e0vx1pZ0yzJ9AipctQX3KqHHvqPQE2iXGEJvT5WnUDTPUBHRxItCVSHUe/7xf46oRUMpllQZXz7sXoAkHLmMbGRsetu9fN21VfPSsg12iYZk/EH7MmY+WZCrxfvk8S3BF+keTAI8MzsfL0cfz9+KF27WKoSq/KvQHzDheRFPHinznTMWXbCrWdFn1LLnXi2YPbcLTpXHtR3QPoHqmhkPorOD3j3sJg3g16J5J8+c/sNIYD8dFgjzjBUuMoBID08CjMH3OlMAN371xDuu6cESJ+t2OS4OcdE1DeWI/Ze9ark0d7UZsTGU+hHUUkj5a/99Sfhael0TRb8UElgDzQvDMxH2cJqXTT0DTy4Bbsra/2j9UW5rF5Ay3QNzvBC/c76FYGgkRwOnD8DbRlYx8E3PzJSNwz63Y8P2kq8vZvojA8aTimKZRiSVC/lnkF0sIi8Z5bhGuln1yzNEsLuwQLxk6T5OeVbPKXmmNUeMzhOc2ehAXZ03BX0SpJTIAEoe/0iGgsHO/Ef06UYtwlcRgfPQTXbVsOBOpnE3lE/Mq9wLoSCjNzNPDC6r3fzkBvCbRn3+RgVsV1vud85jjwG3P8PenHVTFE3ONpOfhlchbeO1KETytLjXdMHhor243DPcNG0UJswIbqE6phWuLU63Us6b3Xs6ZI7/yDuxgbqyvbyRbRdkJ0PBZfej0+PXGI0kEobh6ajsmblnQ809IqWD7dBpzt2ENJ3Tzr2b/yA3SCrkPYRmHLz/9YrB77wQVl5lgok9Plsk6LT8Ebo6fi61NuOLd+QRWzxTDKRN7j6ePxBP37d8VBTNr4qdl0tTCJnUtoGBE8AfemZOGdwzskMe1nqi/EBLlgr5RslC4mQvndI9sp1FsNFxY2VzcQcTvADp9Gp2C4DF3S0xW8dOxj7aKNbtD3pVjw3gtIpQPQXxV9jfKmOs0O5vckgelxw/HiqCuwu/Y0rtn8GRHcDAQoRHWyV8mFmI6vq1ymdu2r6pMZl9FCTMC/jh/AxPWfAB2tuEgDpMmsG1ywrDqAYGCBUtNVm6ByYPy4GxfR+A8iSPguT4Xv+lHg8ZFaSKtIj4jBm9lXy3B8u3QrNpytMO1IDIovjUnAW9nXyDtzdq+WCxEgQzSqr4pPxYuZU7CnrgpvHdoii4a+WG02I0RcGayrS4nE1uAmweHmimWGp+Qbd2fNghYA9nHXz2XckgdRiYMZPy6CiEyB97qRMhc95ZiEW5IyibjNWHGytEMnEcS+lDUV04mYl/YVYv3ZY6qRBscS6ZF0QjPWSf2Gyf7EQsjH+mKZ9J3V5YFt9RFYjpxFsKA3F8HHCroiTw6FbkAUFFiVfNYNb+Rx4Xj+ifvgzR2GD13b6ZC0uc1uSp3snJGT8aTjctnmQ/cOfSYBf7a0E2FPjZiMW5OyyOM24quTh9DR4ap4h1U3IWTFYdj2VyFYkOeSBuQFnj2rC4N9p0cSVCXSt5DCxRnsO625SWj9aToUe5j8rc/76iEZ+Gjibfiq8gDePLhBbtHMz3Xcl3Yp5oy4AssrDxLJ2+DR2vmdU5c6jV6EbjmOkE3HZc4LDpy2qmyuZ++qxegmeqXh7Tk3zCIS5wUb1gKtExPQNCMV6SmJ+NukO6T3PVa0DOUNNYZF/pMc4NoEB14Zcy3cDdV488A6lDXU+HVc2zQQUlyFsLXHYPE0B2kNEcfYAtS3fOBxF3rQA/RyE6TCPv7GfNpA5lF39mDaCy987ZmH8EViFb4/4w48+NRMigsNx7sTbqbCY8cbJWvx/WmXfKYfzJpj21ZWh/DC47C56xAsZLj6rLODyXOdoU8IFOhJflTsoWiYORyto2P9LhUXEo6nM6fj/vRJeL1kDT4u+xHn+SMGLBSuESsrELoz+AIhTpu5RXm2O3muM/QZgTrkzsWirO1OWLdcFo9GZzKuzhyD9ybcguUn9uMvhzehmvbA7SOViKPcFra1Sv5jTb4gRxF5zlLg2dv5zqK76HMCdfQkPz768N34LLWKBFitdkelj2mRLb5CyuoRuayc8lxLsN2KM+cFSkNrfk/zXKd94wLCPtFphzeU9CPmBfuOCOvGa4dBGRYBb1KEvGchL7MRccLjbO76YLvqszzXGS4ogTp6kh97BbGLsCiz+yrPdYZ+IVCHffz1TqZYFnYnrLuH3suS7qJfCdTRk/zYFS5knusMXZ2zXBA0VR0pDh+StYzCWvxh8Ur0Atr2a3b13tUfNXncTehnDIgHmtHj/CjyHAcdeK5aigHEgBOoI/iw7v881xkuGgJ1dEZkd46Z+gsXHYE6RMWGwhx0LBwLpoj/favwYvC4QQxiEP9X+B8kgOvBvk/+mAAAAABJRU5ErkJggg=="
+          alt="Logo"
+          width="40"
+          height="40"
+        /><span class="header-logo-span">Byteon</span></a
+      >
+      <ul class="nav-list">
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#home">Home</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#about">About</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#research"
+            >Research Fields</a
+          >
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#projects">Projects</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#publications"
+            >Publications</a
+          >
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#partners">Partners</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#careers">Careers</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#contact">Contact</a>
+        </li>
+      </ul>
+      <button class="nav-btn" type="button" aria-label="Open mobile menu">
+        <svg class="menu-icon" width="40" height="40">
+          <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-menu"></use>
+        </svg>
+      </button>
+      <button class="close-btn" type="button" aria-label="Close mobile menu">
+        <svg class="close-icon" width="40" height="40">
+          <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-close"></use>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+    <div class="context-menu">
+  <!-- <div class="container"> -->
+  <nav class="context-nav">
+    <ul class="context-nav-list">
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#home">Home</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#about">About</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#research"
+          >Research Fields</a
+        >
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#projects">Projects</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#publications"
+          >Publications</a
+        >
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#partners">Partners</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#careers">Careers</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#contact">Contact</a>
+      </li>
+    </ul>
+  </nav>
+  <!-- </div> -->
+</div>
+
+    <main>
+      <section class="section hero-section" id="home">
+  <div class="hero-bg-wrapper">
+    <div class="container hero-container">
+      <div class="hero-content-wrapper">
+        <picture>
+          <source
+            srcset="/truebyteon/assets/hero-img-desk-41280fe6.png "
+            media="(min-width: 1440px)"
+            width="604"
+            height="604" />
+          <source
+            srcset="/truebyteon/assets/hero-img-mob-c3f772a9.png "
+            width="343"
+            height="343" />
+          <img
+            class="hero-img"
+            src="/truebyteon/assets/hero-img-mob-c3f772a9.png"
+            alt="Figure"
+            width="343"
+            height="343"
+        /></picture>
+        <div class="hero-text-wrapper">
+          <h1 class="hero-main-title">Shaping tomorrow’s computation.</h1>
+          <p class="hero-text">
+            Byteon merges AI, big data, and simulation science to design the
+            next era of intelligence.
+          </p>
+          <a href="#contact" class="hero-link">Explore Projects</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section about-section" id="about">
+  <div class="container about-container">
+    <div class="about-content-wrapper">
+      <div class="about-text-wrapper">
+        <div class="section-title-wrapper about-title-wrapper">
+          <h2 class="section-title about-title">About</h2>
+        </div>
+        <p class="section-subtitle about-subtitle">
+          From theory to breakthrough
+        </p>
+        <p class="about-top-text">
+          Byteon is a hub where academic research meets real-world impact. Our
+          mission is to prototype algorithms, test models, and publish insights
+          that expand the boundaries of digital transformation.
+        </p>
+        <p class="about-bottom-text">
+          We bring together researchers, engineers, and innovators to
+          collaborate on experiments that push computation beyond today’s
+          limits. By combining rigorous science with creative exploration,
+          Byteon develops practical solutions that can shape industries, inform
+          policy, and enhance human life in the digital age.
+        </p>
+      </div>
+      <div class="about-img-wrapper">
+        <ul class="about-list">
+          <li class="about-list-item">
+            <p class="about-number">15+</p>
+            <p class="about-list-item-text">Partner countries</p>
+          </li>
+          <li class="about-list-item">
+            <p class="about-number">120+</p>
+            <p class="about-list-item-text">Algorithm prototypes</p>
+          </li>
+        </ul>
+        <picture>
+          <source
+            srcset="/truebyteon/assets/about-img-mob-c0290422.png "
+            media="(min-width: 1440px)"
+            width="594"
+            height="176" />
+          <source
+            srcset="/truebyteon/assets/about-img-mob-c0290422.png "
+            width="343"
+            height="102" />
+          <img
+            class="about-img"
+            src="/truebyteon/assets/about-img-mob-c0290422.png"
+            alt="Keyboard"
+            width="343"
+            height="102"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section research-section" id="research">
+  <div class="container research-container">
+    <div class="section-title-wrapper about-title-wrapper">
+      <h2 class="section-title about-title">Research Fields</h2>
+    </div>
+    <p class="section-subtitle research-subtitle">Our domains of inquiry</p>
+    <ul class="research-list">
+      <li class="research-list-item">
+        <svg class="research-icon" width="32" height="32">
+          <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-ml"></use>
+        </svg>
+        <p class="research-list-item-text">
+          Machine Learning & Neural Networks
+        </p>
+      </li>
+      <li class="research-list-item">
+        <svg class="research-icon" width="32" height="32">
+          <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-big-data"></use>
+        </svg>
+        <p class="research-list-item-text">Big Data & Predictive Analytics</p>
+      </li>
+      <li class="research-list-item">
+        <svg class="research-icon" width="32" height="32">
+          <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-simulation-models"></use>
+        </svg>
+        <p class="research-list-item-text">
+          Simulation Models for Climate & Economics
+        </p>
+      </li>
+      <li class="research-list-item">
+        <svg class="research-icon" width="32" height="32">
+          <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-ai"></use>
+        </svg>
+        <p class="research-list-item-text">Human-AI Interaction & Ethics</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+      <section class="section projects-section" id="projects">
+  <div class="container projects-container">
+    <div class="projects-content-wrapper">
+      <div class="section-title-wrapper projects-title-wrapper">
+        <h2 class="section-title projects-title">Projects</h2>
+      </div>
+      <p class="section-subtitle projects-subtitle">
+        Turning data into innovation
+      </p>
+      <ul class="projects-list">
+        <li class="projects-list-item">
+          <picture>
+            <source
+              srcset="/truebyteon/assets/projects-img1-desk-5496f6e2.png "
+              media="(min-width: 1440px)"
+              width="272"
+              height="364" />
+            <source
+              srcset="/truebyteon/assets/projects-img1-mob-06d248da.png "
+              width="311"
+              height="364" />
+            <img
+              class="projects-img"
+              src="/truebyteon/assets/projects-img1-mob-06d248da.png"
+              alt="Figure"
+              width="311"
+              height="364"
+              loading="lazy"
+          /></picture>
+          <p class="projects-list-item-text">
+            AI-driven healthcare diagnostics
+          </p>
+        </li>
+        <li class="projects-list-item">
+          <picture>
+            <source
+              srcset="/truebyteon/assets/projects-img2-desk-e2c90924.png "
+              media="(min-width: 1440px)"
+              width="272"
+              height="364" />
+            <source
+              srcset="/truebyteon/assets/projects-img2-mob-95621e7a.png "
+              width="311"
+              height="364" />
+            <img
+              class="projects-img"
+              src="/truebyteon/assets/projects-img2-mob-95621e7a.png"
+              alt="Figure"
+              width="311"
+              height="364"
+              loading="lazy"
+          /></picture>
+          <p class="projects-list-item-text">
+            Predictive climate-economic simulations
+          </p>
+        </li>
+        <li class="projects-list-item">
+          <picture>
+            <source
+              srcset="/truebyteon/assets/projects-img3-desk-38fadabf.png "
+              media="(min-width: 1440px)"
+              width="272"
+              height="364" />
+            <source
+              srcset="/truebyteon/assets/projects-img3-mob-2003ca6e.png "
+              width="311"
+              height="364" />
+            <img
+              class="projects-img"
+              src="/truebyteon/assets/projects-img3-mob-2003ca6e.png"
+              alt="Figure"
+              width="311"
+              height="364"
+              loading="lazy"
+          /></picture>
+          <p class="projects-list-item-text">
+            Algorithmic risk detection in global finance
+          </p>
+        </li>
+        <li class="projects-list-item">
+          <picture>
+            <source
+              srcset="/truebyteon/assets/projects-img4-desk-a3309aa5.png "
+              media="(min-width: 1440px)"
+              width="272"
+              height="364" />
+            <source
+              srcset="/truebyteon/assets/projects-img4-mob-5e973f3a.png "
+              width="311"
+              height="364" />
+            <img
+              class="projects-img"
+              src="/truebyteon/assets/projects-img4-mob-5e973f3a.png"
+              alt="Figure"
+              width="311"
+              height="364"
+              loading="lazy"
+          /></picture>
+          <p class="projects-list-item-text">Decentralized data ecosystems</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+      <section class="section publications-section" id="publications">
+  <div class="container publications-container">
+    <div class="publications-content-wrapper">
+      <div class="publications-text-wrapper">
+        <div class="section-title-wrapper publications-title-wrapper">
+          <h2 class="section-title publications-title">Publications</h2>
+        </div>
+        <p class="section-subtitle publications-subtitle">
+          Knowledge shared, progress accelerated.
+        </p>
+        <p class="publications-text">
+          Upunitex is not another generic online school. We design AI-powered,
+          adaptive learning journeys for adults who want to stay relevant in
+          tech, business, and creative industries. Our focus is on practical
+          skills, guided by expert mentors, enhanced with personalized AI
+          tutoring.
+        </p>
+        <ul class="publications-list">
+          <li class="publications-list-item">
+            <a href="#contact" class="publications-item-link">
+              <span class="publications-item-text"
+                >"Neural Pathways in Predictive Healthcare"</span
+              >
+              <svg class="arrow-icon" width="20" height="20">
+                <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-arrow"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="publications-list-item">
+            <a href="#contact" class="publications-item-link">
+              <span class="publications-item-text"
+                >"AI for Climate Resilience: Modeling Future Economies"</span
+              >
+              <svg class="arrow-icon" width="20" height="20">
+                <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-arrow"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="publications-list-item">
+            <a href="#contact" class="publications-item-link">
+              <span class="publications-item-text"
+                >Open Dataset: European Urban Mobility Data 2020–2025</span
+              >
+              <svg class="arrow-icon" width="20" height="20">
+                <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-arrow"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <picture>
+        <source
+          srcset="/truebyteon/assets/publications-img-mob-595e4a8a.png "
+          media="(min-width: 1440px)"
+          width="594"
+          height="464" />
+        <source
+          srcset="/truebyteon/assets/publications-img-mob-595e4a8a.png "
+          width="343"
+          height="300" />
+        <img
+          class="publications-img"
+          src="/truebyteon/assets/publications-img-mob-595e4a8a.png"
+          alt="Figure"
+          width="343"
+          height="300"
+          loading="lazy"
+      /></picture>
+    </div>
+  </div>
+</section>
+
+      <section class="section partners-section" id="partners">
+  <div class="container partners-container">
+    <div class="partners-content-wrapper">
+      <div class="partners-text-wrapper">
+        <div class="section-title-wrapper partners-title-wrapper">
+          <h2 class="section-title partners-title">Partners</h2>
+        </div>
+        <p class="section-subtitle partners-subtitle">
+          Collaboration powers discovery
+        </p>
+        <p class="partners-text">
+          Participation in EU Horizon initiatives and global innovation
+          networks.
+        </p>
+      </div>
+      <picture>
+        <source
+          srcset="/truebyteon/assets/partners-img-mob-c903afd0.png "
+          media="(min-width: 1440px)"
+          width="644"
+          height="121" />
+        <source
+          srcset="/truebyteon/assets/partners-img-mob-c903afd0.png "
+          width="283"
+          height="53" />
+        <img
+          class="partners-img"
+          src="/truebyteon/assets/partners-img-mob-c903afd0.png"
+          alt="Brands"
+          width="283"
+          height="53"
+          loading="lazy"
+      /></picture>
+    </div>
+  </div>
+</section>
+
+      <section class="section careers-section" id="careers">
+  <div class="container careers-container">
+    <div class="section-title-wrapper about-title-wrapper">
+      <h2 class="section-title about-title">Careers</h2>
+    </div>
+    <p class="section-subtitle careers-subtitle">Join Byteon</p>
+    <ul class="careers-list">
+      <li class="careers-list-item">
+        <div class="careers-icon-wrapper">
+          <svg class="careers-icon" width="24" height="24">
+            <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-research"></use>
+          </svg>
+        </div>
+        <p class="careers-list-item-text">AI Research Fellows</p>
+      </li>
+      <li class="careers-list-item">
+        <div class="careers-icon-wrapper">
+          <svg class="careers-icon" width="24" height="24">
+            <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-science"></use>
+          </svg>
+        </div>
+        <p class="careers-list-item-text">Data Science Internships</p>
+      </li>
+      <li class="careers-list-item">
+        <div class="careers-icon-wrapper">
+          <svg class="careers-icon" width="24" height="24">
+            <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-programs"></use>
+          </svg>
+        </div>
+        <p class="careers-list-item-text">Postdoctoral Programs</p>
+      </li>
+      <li class="careers-list-item">
+        <div class="careers-icon-wrapper">
+          <svg class="careers-icon" width="24" height="24">
+            <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-industry"></use>
+          </svg>
+        </div>
+        <p class="careers-list-item-text">Industry Collaboration Residencies</p>
+      </li>
+    </ul>
+    <a href="#home" class="careers-link">Apply Now</a>
+  </div>
+</section>
+
+      <section class="section contact-section" id="contact">
+  <div class="container contact-container">
+    <div class="contact-content-wrapper">
+      <div class="contact-text-wrapper">
+        <div class="section-title-wrapper contact-title-wrapper">
+          <h2 class="section-title contact-title">Contact</h2>
+        </div>
+        <p class="section-subtitle contact-subtitle">
+          Let’s build the future together
+        </p>
+        <ul class="contact-list">
+          <li class="contact-list-item">
+            <svg class="contact-icon" width="24" height="24">
+              <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-collaboration"></use>
+            </svg>
+            <div class="contact-item-text-wrapper">
+              <p class="contact-item-text">Research Collaboration:&nbsp;</p>
+              <a
+                href="mailto:research@truebyteon.space"
+                class="contact-item-link"
+                >research@truebyteon.space
+              </a>
+            </div>
+          </li>
+          <li class="contact-list-item">
+            <svg class="contact-icon" width="24" height="24">
+              <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-media"></use>
+            </svg>
+            <div class="contact-item-text-wrapper">
+              <p class="contact-item-text">Media & Press:&nbsp;</p>
+              <a href="mailto:media@truebyteon.space" class="contact-item-link"
+                >media@truebyteon.space
+              </a>
+            </div>
+          </li>
+          <li class="contact-list-item">
+            <svg class="contact-icon" width="24" height="24">
+              <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-email"></use>
+            </svg>
+            <div class="contact-item-text-wrapper">
+              <p class="contact-item-text">General Inquiries:&nbsp;</p>
+              <a href="mailto:info@truebyteon.space" class="contact-item-link"
+                >info@truebyteon.space
+              </a>
+            </div>
+          </li>
+          <li class="contact-list-item">
+            <svg class="contact-icon" width="24" height="24">
+              <use href="/truebyteon/assets/sprite-a28fca17.svg#icon-address"></use>
+            </svg>
+            <p class="contact-item-location-text">
+              Byteon LLC, Mäealuse 15, Tallinn, Estonia
+            </p>
+          </li>
+        </ul>
+      </div>
+      <picture>
+        <source
+          srcset="/truebyteon/assets/contact-img-mob-f61ed8f1.png "
+          media="(min-width: 1440px)"
+          width="548"
+          height="412" />
+        <source
+          srcset="/truebyteon/assets/contact-img-mob-f61ed8f1.png "
+          width="343"
+          height="258" />
+        <img
+          class="contact-img"
+          src="/truebyteon/assets/contact-img-mob-f61ed8f1.png"
+          alt="Robotic hand"
+          width="343"
+          height="258"
+          loading="lazy"
+      /></picture>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <footer class="footer" id="footer">
+  <div class="container footer-container">
+    <div class="footer-top-wrapper">
+      <a href="mailto:info@truebyteon.space" class="footer-email-link"
+        >info@truebyteon.space</a
+      >
+      <nav class="footer-nav">
+        <ul class="footer-list">
+          <li class="footer-list-item">
+            <a class="footer-link" href="./privacy-policy.html"
+              >Privacy Policy</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a class="footer-link" href="./terms-and-conditions.html"
+              >Terms and Conditions</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a class="footer-link" href="./cookies-policy.html"
+              >Cookies Policy</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-text">© 2025 truebyteon.space – All rights reserved.</p>
+  </div>
+</footer>
+
+    <section id="cookie-banner" class="cookie-banner-section">
+  <div class="cookie-banner-wrapper">
+    <p class="cookie-banner-text">
+      We use cookies to enhance your experience while using our website. By
+      continuing to use this site, you consent to our use of cookies.
+    </p>
+    <div class="cookie-banner-buttons">
+      <button class="cookie-accept-btn" id="cookie-accept">Accept</button>
+      <button class="cookie-decline-btn" id="cookie-decline">Reject</button>
+    </div>
+  </div>
+</section>
+
+
+    
+  </body>
+</html>
