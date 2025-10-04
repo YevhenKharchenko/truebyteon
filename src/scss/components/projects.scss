@@ -1,15 +1,18 @@
-.projects-wrapper {
+.projects-section {
+  padding-bottom: 60px;
+
   @include media(desktop) {
   }
 }
 
-.projects-section {
-  padding-top: 30px;
-  padding-bottom: 90px;
+.projects-content-wrapper {
+  box-shadow: 0 -40px 70px 0 rgba(45, 111, 163, 0.3);
+  background: #080b0e;
+  border-radius: 8px;
+  padding: 30px 16px;
 
   @include media(desktop) {
-    padding-top: 60px;
-    padding-bottom: 160px;
+    padding: 60px 30px;
   }
 }
 
@@ -24,8 +27,10 @@
 }
 
 .projects-subtitle {
+  margin-bottom: 40px;
+
   @include media(desktop) {
-    text-transform: uppercase;
+    margin-bottom: 60px;
   }
 }
 
@@ -34,91 +39,39 @@
   flex-direction: column;
   align-items: center;
   gap: 32px;
-  margin-bottom: 40px;
 
   @include media(desktop) {
     flex-direction: row;
     justify-content: center;
-    margin-bottom: 60px;
+    align-items: start;
   }
 }
 
 .projects-list-item {
-  background: linear-gradient(45deg, #050510 0%, #17691f 100%);
-  border: 1px solid #22525a;
-  border-radius: 16px;
-  padding: 20px;
   width: 100%;
   max-width: 343px;
-  min-height: 344px;
+  min-height: 412px;
 
   @include media(desktop) {
-    max-width: 394px;
-    min-height: 344px;
+    max-width: 272px;
+    min-height: 436px;
   }
 }
 
 .projects-img {
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 20px;
-}
-
-.projects-list-item-title {
-  font-family: 'Space Grotesk', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.33333;
-  text-transform: uppercase;
-  color: #fff;
-  margin-bottom: 20px;
-
-  @include media(desktop) {
-  }
+  margin-bottom: 24px;
 }
 
 .projects-list-item-text {
+  padding: 0 20px;
   font-family: 'Inter', sans-serif;
-  font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #fff;
+  color: rgba(255, 255, 255, 0.7);
 
   @include media(desktop) {
-  }
-}
-
-.projects-start-link {
-  background: #0f8;
-  border-radius: 50px;
-  padding: 12px 28px;
-  width: 100%;
-  max-width: 343px;
-  font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #3e3e3e;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  transition: all 0.3s ease-in-out;
-
-  &:active,
-  &:focus {
-    background: #fff;
-    color: #3e3e3e;
-  }
-
-  @include media(desktop) {
-    max-width: max-content;
-    margin-left: auto;
-    margin-right: auto;
-
-    &:hover {
-      background: #fff;
-      color: #3e3e3e;
-    }
   }
 }
